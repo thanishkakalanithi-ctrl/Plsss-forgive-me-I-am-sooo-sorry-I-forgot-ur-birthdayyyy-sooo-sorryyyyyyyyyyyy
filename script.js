@@ -1,0 +1,4 @@
+const no=document.getElementById('no');const yes=document.getElementById('yes');
+no.onmouseover=()=>{no.style.position='absolute';no.style.left=Math.random()*80+'vw';no.style.top=Math.random()*80+'vh';};
+setTimeout(()=>{let j=document.getElementById('jump');j.src='images/'+(1+Math.floor(Math.random()*4))+'.jpeg';j.style.display='block';try{document.getElementById('boom').play()}catch(e){}setTimeout(()=>j.style.display='none',800);},3500);
+yes.onclick=()=>{document.body.innerHTML='<div style="padding-top:20vh"><h1>YAY 😭</h1><h2>HAPPY BELATED BIRTHDAY RITHIKA ❤️</h2><p>bro i actually felt so dumb after realizing i forgot 😭 thanks for forgiving me.</p>🎉🎉🎉</div>';};
